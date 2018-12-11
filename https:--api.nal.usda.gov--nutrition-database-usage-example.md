@@ -4,7 +4,7 @@ simple usage example: test case - banana
 
 first, we will need to find the unique id of "banana"
 for that purpose we will have to use the following http request:
-https://api.nal.usda.gov/ndb/search/?format=**{Format}**&q=**{Food}**&max=**{max number}**&offset=0&api_key=**{API_Key}**
+https://api.nal.usda.gov/ndb/search/?format=**{Format}**&q=**{Food}**&max=**{max_number}**&offset=0&api_key=**{API_Key}**
 where:
 * Format - describing the desired response format, can be either xml or json.
 * Food - the name of the requested food.
@@ -17,7 +17,7 @@ then, we will select unique id of the desired food returned from the previous re
 in this example it was 09041.
 
 when we have unique id of food, we can search for its nutritions value by the following request:
-https://api.nal.usda.gov/ndb/reports/?ndbno={unique id}&type=b&format={Format}&api_key={API_Key}
+https://api.nal.usda.gov/ndb/reports/?ndbno={unique_id}&type=b&format={Format}&api_key={API_Key}
 for that example we will request:
 https://api.nal.usda.gov/ndb/reports/?ndbno=09041&type=b&format=xml&api_key=Unjc2Z4luZu0sKFBGflwS7cnxEiU83YygiIU37Ul
 
