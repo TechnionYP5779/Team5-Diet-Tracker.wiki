@@ -28,7 +28,7 @@ We defined the following issues to have, in two weeks from now:
 * Check "CountIT" and "Helli Maman" apps and learn the way they treat food tracking+eating behaviors
 * Check for "Zahi Kna'an" and his recommended-calories calculation methods
 * In "what did I eat" - notify the user with rounded numbers and not with the actual ones, consider changes to notify in daily-percentages instead of a fixed number of calories/grams of other nutritional values
-* Write a "behavioral script" that will question the user about his behaviors and try to learn something from it
+
 
 ### Conclusions
 
