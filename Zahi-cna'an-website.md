@@ -11,3 +11,8 @@ Another idea is to hold pool of general tips about diet, and when the user asks 
 We can add a large number of tips (from Zahi cna'an website) or get it from some database and save them.
 
 There are some tables and graphs in the site that contains information about general weight tips and statistics. We can send links to them from the app to the user mail for him to get more info and maybe help him in his diet goals.
+
+Also we can add tracking of vitamins, sleep habits and other habits of the user which are important for his diet.
+
+In summary, we can add tracking of more things for the user and his dietitian (in the case there is one) to know his progress and work together better on the user diet.
+In addition, we can make the app give tips for better lifestyle of the user (with a focus on diet).
