@@ -18,7 +18,7 @@ user with useful tips:
 
 2. Behavioral monitoring - we should pay a lot of attention to the user as a private, and try to track his eating habits: why did he eat the thing he just ate? is it because he is depressed ? maybe we can tell him something cheerful so he can "get back to normal" ; did he eat faster than usual? we should ask him and tell him not to do that; etc.
 
-Another important thing that Tamar mentioned is that most of the eating problems happen at home rather than at work, e.g.  when taking the kids somewhere and we "forget" ot don't have time to eat - then, if we put an Alexa device close to the refrigerator it may help. In addition, we could add the following feature: if we know that the user happens to be at work during XX:YY - ZZ::WW , then in a kater hour we can tell him something like "i see that you just returned from work - did you eat yet?" 
+Another important thing that Tamar mentioned is that most of the eating problems happen at home rather than at work, e.g.  when taking the kids somewhere and we "forget" ot don't have time to eat - then, if we put an Alexa device close to the refrigerator it may help. In addition, we could add the following feature: if we know that the user happens to be at work during XX:YY - ZZ::WW , then in a later hour we can tell him something like "i see that you just returned from work - did you eat yet?" 
 
 ### Work plan
 
