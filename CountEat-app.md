@@ -1,7 +1,7 @@
-Tamar our client suggested to look into the CountEat app and get inspired by it for some ideas to our alexa app.
+Tamar our client suggested to look into the CountEat app and get inspired by it for some ideas to our Alexa app.
 This app is developed with Maccabi and Zahi Cna'an, and its purpose is to change the user eating habits for better ones.
 
-After siging up you enter you weight, gender, height, wanted weight and level of sport activity.
+After signing up you enter you weight, gender, height, wanted weight and level of sport activity.
 It then giving you recommended calories consumption and you can start using the app.
 
 The main feature of the app is adding meals.
@@ -38,3 +38,8 @@ We can do so by asking the user the questions above after each meal, but its bet
 Monitoring eating habits can benefit to our app by:
 1. The user can easily monitor every aspect of his eating (nutritional values and habits) and it can make the app more total about the eating issue.
 2. In case the user sees a dietitian, by saving all this information in the app, the dietitian can better inspect his client and together they can get better results.
+
+In contrast to our app, CountEat looks at meals and at their calories, and our app gets info about specific food.
+Eating habits are more related to the total meal so the better solution for monitoring this habits should be by adding some meal monitoring to our app. For example describing each meal by eating habits, but the nutritional values would registered normally (By each item in the meal told separately)
+
+In summary, our app could benefit from adding eating habits monitoring, but we need to think of way to monitor those habits in pleasant way for the user and to integrate it in a good way for our existing app behavior.
