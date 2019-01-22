@@ -6,10 +6,13 @@ It then giving you recommended calories consumption and you can start using the 
 
 The main feature of the app is adding meals.
 First you press the button "add meal", and it starts your meal, after answering some questions:
+
 * are you hungry?
 * how much are you hungry?
 * why are you eating (tired, depressed etc.)
+
 After answering those questions when you finish the meal you can press finish meal button and then it asks you those questions:
+
 * Are you full?
 * Your level of fullness?
 * Meal's calories?
