@@ -1,7 +1,6 @@
 ### Introduction
 
 * document food eaten and question Diet tracker about it:
-
 The app lets you record the food you eat. By saying to it what did you eat it saves it in its database with all its nutrition values. The values are from the usda database and diet tracker access it  according to the food recorded.
 You can ask the app "what did I eat" and it will tell everything you have eaten today and the amount of each food.
 
