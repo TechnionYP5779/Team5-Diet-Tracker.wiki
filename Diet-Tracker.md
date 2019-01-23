@@ -1,12 +1,16 @@
 ### Introduction
 
-
-
 * document food eaten and question Diet tracker about it:
+The app lets you record the food you eat. By saying to it what did you eat it saves it in its database with all its nutrition values. The values are from the usda database and diet tracker access it  according to the food recorded.
+You can ask the app "what did I eat" and it will tell everything you have eaten today and the amount of each food.
+
 
 * document drinks and question Diet Tracker about it:
+The same above can be used with drinking. The app records your drinks and their amounts, and also their nutrition values according the usda database.
+You can question it about the drinks you had today by asking it "what did i drink".
 
 * record cigarettes smoked and set a limit:
+Diet Tracker lets you keep track of your smoking habits. You can tell it you smoked a ciggarete, and if you set a daily limit for number of ciggaretes to smoke the app will alert you about it.
  [#60](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/60)
  [#62](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/62) 
 [#69](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/69)
