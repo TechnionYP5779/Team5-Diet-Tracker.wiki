@@ -9,8 +9,11 @@
 
 
 * document drinks and question Diet Tracker about it:
-The same above can be used with drinking. The app records your drinks and their amounts, and also their nutrition values according the usda database.
-You can question it about the drinks you had today by asking it "what did i drink".
+
+  The same above can be used with drinking. The app records your drinks and their amounts, and also their nutrition values 
+  according the usda database.
+  You can question it about the drinks you had today by asking it "How much cups of water i drank today" for example.
+  ![capture](https://user-images.githubusercontent.com/22839039/51633370-2d5b8100-1f5a-11e9-82ae-47981ba2b419.JPG)
 
 * record cigarettes smoked and set a limit:
 Diet Tracker lets you keep track of your smoking habits. You can tell it you smoked a ciggarete, and if you set a daily limit for number of ciggaretes to smoke the app will alert you about it.
