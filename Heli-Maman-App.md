@@ -6,6 +6,6 @@ When the user first enter to the application he need to fill a settings form whi
 
 ### nice to have
 
-- Currntly, our app doesn't fully support reminers. The user is required to document his last meal only when logged in. Heli Maman application presents an appropriate reminder every few hours including expected cups of water the user should have drank so far.
+- Currently, our app doesn't fully support reminers. The user is required to document his last meal only when logged in. Heli Maman application presents an appropriate reminder every few hours including expected cups of water the user should have drank so far.
 
-- In Heli Maman application the user can set a menu (restrictions upon the meals documentation ) which will help him to limit his calories' consumption and the kinds of food he can document (gluten free and vegetarian).
+- In Heli Maman application the user can set a menu (restrictions upon the meals documentation ) which will help him to limit his calories' consumption and the kinds of food he can document (gluten free and vegetarian for exmaple).
