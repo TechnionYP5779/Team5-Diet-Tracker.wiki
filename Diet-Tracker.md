@@ -25,7 +25,7 @@
   
   issues:
   [#60](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/60)
-  [#62](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/62)   
+  [#62](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/62)
   [#69](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/69)
 
 * set/ get user info: weight, height , age, blood pressure:
