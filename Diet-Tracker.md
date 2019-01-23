@@ -16,20 +16,34 @@
   ![capture](https://user-images.githubusercontent.com/22839039/51633370-2d5b8100-1f5a-11e9-82ae-47981ba2b419.JPG)
 
 * record cigarettes smoked and set a limit:
-Diet Tracker lets you keep track of your smoking habits. You can tell it you smoked a ciggarete, and if you set a daily limit for number of ciggaretes to smoke the app will alert you about it.
- [#60](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/60)
- [#62](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/62) 
-[#69](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/69)
 
-* set/ get user info: weight, height , age, blood presure:
-[#60](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/60)
-[#63](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/63)
-[#69](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/69)
-[#79](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/79)
+  Diet Tracker lets you keep track of your smoking habits. You can tell it you smoked a cigarette and ask how much you 
+  smoked today.
+  You can also set daily limit for cigarettes to smoke.
+  ![capture](https://user-images.githubusercontent.com/22839039/51633736-081b4280-1f5b-11e9-8f0f-077ce6cd3752.JPG)
+  ![capture2](https://user-images.githubusercontent.com/22839039/51633735-081b4280-1f5b-11e9-8932-7beb21483003.JPG)
+  issues:
+  [#60](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/60)
+  [#62](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/62)   
+  [#69](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/69)
+
+* set/ get user info: weight, height , age, blood pressure:
+  
+  The app saves information about the user like weight, height, age and blood pressure if the user wants to record it to 
+  keep track of it.
+  ![capture](https://user-images.githubusercontent.com/22839039/51634059-ed959900-1f5b-11e9-83b7-f09d57cc9f2e.JPG)
+  issues:
+  [#60](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/60)
+  [#63](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/63)
+  [#69](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/69)
+  [#79](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/79)
 
 * set/ get user goals: proteins, carbs, fats, clories, weight, and get indication from alexa:
-[#61](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/61)
-[#75](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/75)
+  The app lets you keep track of your daily nutrition values and weight by setting goals and asking about your progress.
+  ![capture](https://user-images.githubusercontent.com/22839039/51634368-bffd1f80-1f5c-11e9-822b-6317db0f34d0.JPG)
+  issues:
+  [#61](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/61)
+  [#75](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/75)
 
 * BMI calculator:
   [#76](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/76)
