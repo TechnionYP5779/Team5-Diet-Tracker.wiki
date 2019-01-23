@@ -32,6 +32,7 @@
   
   The app saves information about the user like weight, height, age and blood pressure if the user wants to record it to 
   keep track of it.
+
   ![capture](https://user-images.githubusercontent.com/22839039/51634059-ed959900-1f5b-11e9-83b7-f09d57cc9f2e.JPG)
 
   issues:
