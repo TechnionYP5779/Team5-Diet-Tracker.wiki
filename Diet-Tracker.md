@@ -6,7 +6,7 @@
 * document drinks and question Diet Tracker about it
 * record cigarettes smoked and set a limit
 * set/ get user info: weight, height , age, blood presure
-* set/ get user goals: proteins, carbs, fats, clories, weight, and get indication alexa
+* set/ get user goals: proteins, carbs, fats, clories, weight, and get indication from alexa
 * BMI calculator  [#76](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/76)
 * document alcoholic drinks and check if the user is fir to drive
 * send emails to the user with daily and weekly statistics
