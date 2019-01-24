@@ -1,4 +1,8 @@
 ### Introduction
+Diet Tracker is an expansion for Alexa (a skill) which let its users to track their nutrition habits, set goals (for example the number of calories to be consumed per day) and get an indication based on all the collected data. In difference from existing nutrition tracker apps in which the tracking is done manually, the tracking process using Diet Tracker is much simpler, the user can simply shout into the air: "Alexa, tell Diet Tracker I ate one cup of rice" and it will be documented with all the appropriate nutrition values. All the information stored can be sent as detailed email to the user when Diet Tracker is asked to do so.
+In addition, Diet Tracker itself can use the tracked data to calculate BMI, perform drive fitting testing (based on alcohol percentage in blood estimation) and even give tips for the user regarding better eating habits. 
+
+### Detailed explanation and examples
 
 * document food eaten and question Diet tracker about it:
 
