@@ -10,8 +10,12 @@ In addition, Diet Tracker itself can use the tracked data to calculate BMI, perf
   nutrition values. The values are from the usda database and diet tracker access it  according to the food recorded.
   You can ask the app "what did I eat" and it will tell everything you have eaten today and the amount of each food.
 
-  ![capture](https://user-images.githubusercontent.com/22839039/51633034-69421680-1f59-11e9-85c4-9f58b6f69fdb.JPG)
-
+  ![Imgur](https://i.imgur.com/BO7B0pI.png)
+  
+  and querying:
+  
+  ![Imgur](https://i.imgur.com/zEdb5AZ.png)
+  
 
 * document drinks and question Diet Tracker about it:
 
@@ -55,7 +59,9 @@ In addition, Diet Tracker itself can use the tracked data to calculate BMI, perf
 
 * set/ get user goals: proteins, carbs, fats, clories, weight, and get indication from alexa:
   The app lets you keep track of your daily nutrition values and weight by setting goals and asking about your progress.
+
   ![capture](https://user-images.githubusercontent.com/22839039/51634368-bffd1f80-1f5c-11e9-822b-6317db0f34d0.JPG)
+
   ![untitled](https://user-images.githubusercontent.com/22839039/51635525-a4474880-1f5f-11e9-9561-9b165d736422.png)
 
   issues:
@@ -66,6 +72,7 @@ In addition, Diet Tracker itself can use the tracked data to calculate BMI, perf
 
   By asking diet tracker "what is my bmi", it calcultes you bmi using the height and weight you provided.
   In case of missing info the app would inform you.
+
   ![untitled](https://user-images.githubusercontent.com/22839039/51635476-88dc3d80-1f5f-11e9-9254-3fdeb900d962.png)
 
   issues:
@@ -88,6 +95,7 @@ In addition, Diet Tracker itself can use the tracked data to calculate BMI, perf
   By asking the app for daily or weekly reports, you can get detailed reports to your mail about the last day or week, 
   including what did you eat, how much did you drink, smoked and etc.
   "Send me an email" for daily report and “Send me weekly report” for weekly report
+
   ![untitled](https://user-images.githubusercontent.com/22839039/51635678-0e5fed80-1f60-11e9-9ceb-72f51b801f82.png)
 
   issues:
@@ -99,6 +107,7 @@ In addition, Diet Tracker itself can use the tracked data to calculate BMI, perf
 
   You can get an email with graph describing your weight progress in the past 2 weeks by saying “Report my weight 
   progress”. 
+
   ![untitled](https://user-images.githubusercontent.com/22839039/51635789-49fab780-1f60-11e9-97cf-c609d396b42e.png)
 
   issues:
@@ -106,9 +115,20 @@ In addition, Diet Tracker itself can use the tracked data to calculate BMI, perf
 
 * time sensitive promps:
  [#77](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/77)
+ for example:
+  
+  ![Imgur](https://i.imgur.com/gwixik6.png)
+
+ also diet tracker has active questioning:
+
+ ![Imgur](https://i.imgur.com/8VSSuBI.png)
 
 * notify the user with tips for right eating behavior:
  [#104](https://github.com/TechnionYP5779/Team5-Fitnesspeaker/issues/104)
+
+ for example:
+ 
+ ![Imgur](https://i.imgur.com/fjcSDQK.png)
 
 
 
