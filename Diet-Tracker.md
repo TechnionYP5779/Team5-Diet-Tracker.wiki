@@ -9,6 +9,7 @@ In addition, Diet Tracker itself can use the tracked data to calculate BMI, perf
   The app lets you record the food you eat. By saying to it what did you eat it saves it in its database with all its 
   nutrition values. The values are from the usda database and diet tracker access it  according to the food recorded.
   You can ask the app "what did I eat" and it will tell everything you have eaten today and the amount of each food.
+
   ![capture](https://user-images.githubusercontent.com/22839039/51633034-69421680-1f59-11e9-85c4-9f58b6f69fdb.JPG)
 
 
@@ -17,14 +18,21 @@ In addition, Diet Tracker itself can use the tracked data to calculate BMI, perf
   The same above can be used with drinking. The app records your drinks and their amounts, and also their nutrition values 
   according the usda database.
   You can question it about the drinks you had today by asking it "How much cups of water i drank today" for example.
+
   ![capture](https://user-images.githubusercontent.com/22839039/51633370-2d5b8100-1f5a-11e9-82ae-47981ba2b419.JPG)
+  
+  It also works with soft drinks for example:
+
+  ![Imgur](https://i.imgur.com/72UYEsP.png)
 
 * record cigarettes smoked and set a limit:
 
   Diet Tracker lets you keep track of your smoking habits. You can tell it you smoked a cigarette and ask how much you 
   smoked today.
   You can also set daily limit for cigarettes to smoke.
+
   ![capture](https://user-images.githubusercontent.com/22839039/51633736-081b4280-1f5b-11e9-8f0f-077ce6cd3752.JPG)
+
   ![capture2](https://user-images.githubusercontent.com/22839039/51633735-081b4280-1f5b-11e9-8932-7beb21483003.JPG)
   
   issues:
