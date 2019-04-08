@@ -1,6 +1,6 @@
 ### Part 1: check whether Alexa can ask the user yes/no question, or ask the user 2 questions in one intent
 
-answer.
+The AMAZON.YesIntent and AMAZON.NoIntent are useful for handling a “yes” or “no” utterance while improving dialog accuracy and creating more natural voice-first experiences.
 
 Relevant Links:
 
