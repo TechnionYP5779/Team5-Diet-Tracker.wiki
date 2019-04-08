@@ -14,5 +14,5 @@ grading:
 - Else, (For example, the quantity unit "slice") will add 1/3 to the rate.
 
 3. For every result's element, by descending order, perform: if the element has a matching quantity units- return it.
-4. If there is no element with matching quantity units, and it holds the pre-defined string-matching threshold, try to convert using our Convertion-mechanism.
-* The threshold - 1/3
+4. If there is no element with matching quantity units, take the highest that is above the threshold. Otherwise notify the user about the error.
+* The threshold - 1/4
