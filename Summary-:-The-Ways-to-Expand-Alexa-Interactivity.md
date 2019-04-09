@@ -29,6 +29,10 @@ Our goal is to make the Alexa accessible for hebrew-speaking users, and therefor
 There was an attempt to do it, using the IBM Text to Speech service (TTS) provides an Application Programming Interface (API) that uses IBM's speech-synthesis capabilities to convert written text to natural-sounding speech. We will overview this direction.
 
 ##### Alexa's Words in Foreign Language:
+We will use **phonemes** to speak in the hebrew language, for example "Havita" for omelet. It provides a phonemic/phonetic pronunciation for the contained text.
+Moreover from the Amazon ssml reference:
+![](https://i.imgur.com/I9aRljJ.jpg)
+and moreover can be seen in the link given below (4).
 
 
 
@@ -41,3 +45,7 @@ Relevant Links:
 [1] - https://developer.amazon.com/docs/custom-skills/develop-skills-in-multiple-languages.html
 
 [2] - https://www.hackster.io/sparkgene/how-to-make-alexa-speak-your-language-24c091
+
+[3] - https://stackoverflow.com/questions/42170495/how-can-alexa-pronounce-something-in-english-while-using-german-in-skill-setting
+
+[4] - https://developer.amazon.com/docs/custom-skills/speech-synthesis-markup-language-ssml-reference.html#phoneme
