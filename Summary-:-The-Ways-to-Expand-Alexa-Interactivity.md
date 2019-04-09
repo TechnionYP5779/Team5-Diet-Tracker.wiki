@@ -2,6 +2,18 @@
 
 The AMAZON.YesIntent and AMAZON.NoIntent are useful for handling a “yes” or “no” utterance while improving dialog accuracy and creating more natural voice-first experiences. 
 
+##### AMAZON.YesIntent and Amazon.NoIntent:
+
+
+##### Dialog model:
+
+
+##### Yes/No Intents in Dialog Model:
+
+
+
+More info in the links below.
+
 Relevant Links:
 
 [1] -  https://developer.amazon.com/blogs/alexa/post/2a70a910-7083-423a-bc12-ea1ae9f5e5a2/using-yes-no-intents-with-dialog-management
