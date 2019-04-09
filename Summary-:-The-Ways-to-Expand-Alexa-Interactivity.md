@@ -8,4 +8,6 @@ Relevant Links:
 
 [2] - https://stackoverflow.com/questions/48659063/alexa-skill-with-multiple-yes-no-questions
 
-### Part 2:
+### Part 2: Find whether it possible to speak to alexa in different ways
+
+#### Languages:
