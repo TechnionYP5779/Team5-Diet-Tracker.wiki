@@ -28,6 +28,9 @@ The general idea for speaking with alexa, is a summary of the link given below, 
 Our goal is to make the Alexa accessible for hebrew-speaking users, and therefore we further checked it (link 2).
 There was an attempt to do it, using the IBM Text to Speech service (TTS) provides an Application Programming Interface (API) that uses IBM's speech-synthesis capabilities to convert written text to natural-sounding speech. We will overview this direction.
 
+##### Alexa's Words in Foreign Language:
+
+
 
 ##### User's languages:
 Users who interact with Alexa in a particular language can use skills that support that language. For example, a user might set their Alexa device to use German.
