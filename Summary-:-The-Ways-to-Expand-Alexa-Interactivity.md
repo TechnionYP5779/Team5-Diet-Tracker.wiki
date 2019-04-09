@@ -10,7 +10,10 @@ The AMAZON.YesIntent and AMAZON.NoIntent are useful for handling a “yes” or 
 
 ##### Yes/No Intents in Dialog Model:
 
+if we want that the Alexa will be able to ask several yes/no questions, there is a one mainly way to do so. 
+One of the ways would be to keep the state or a question in the self.attributes. That is some kind of session variables which is shared between intents and wiped out once the user ends using a skill.
 
+For example, you can store there the last question you have asked the user by self.attrbiutes["lastQuestionID"] = questionId or a current "level". Then, once your "Yes/No" intent has been triggered you can use that value and decide what to do next.
 
 More info in the links below.
 
