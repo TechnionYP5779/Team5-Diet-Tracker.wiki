@@ -12,7 +12,8 @@ Relevant Links:
 
 #### Languages:
 
-##### Alexa's Languages:
+##### Alexa's Current Languages:
+
 A skill can support a single language, or any combination of the available languages: 
 English (AU), English (CA), English (IN), English (UK), English (US), French (CA), French (FR), German (DE), Italian (IT), Japanese (JP), Spanish (ES), Spanish (MX).
 Unfortunately, Hebrew is still impossible for her to speak.
@@ -23,6 +24,9 @@ The general idea for speaking with alexa, is a summary of the link given below, 
 * Configure the skill in the developer console with the new endpoints, the new voice user interface, and other language-specific information.
 * Test the new language version of your skill & Configure the distribution for your skill.
 
+##### Alexa's New Languages:
+Our goal is to make the Alexa accessible for hebrew-speaking users, and therefore we further checked it (link 2).
+There was an attempt to do it, using the IBM Text to Speech service (TTS) provides an Application Programming Interface (API) that uses IBM's speech-synthesis capabilities to convert written text to natural-sounding speech. We will overview this direction.
 
 
 ##### User's languages:
@@ -32,3 +36,5 @@ Users who interact with Alexa in a particular language can use skills that suppo
 Relevant Links:
 
 [1] - https://developer.amazon.com/docs/custom-skills/develop-skills-in-multiple-languages.html
+
+[2] - https://www.hackster.io/sparkgene/how-to-make-alexa-speak-your-language-24c091
