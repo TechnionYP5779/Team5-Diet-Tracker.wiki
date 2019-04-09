@@ -13,6 +13,21 @@ Relevant Links:
 #### Languages:
 
 ##### Alexa's Languages:
+A skill can support a single language, or any combination of the available languages: 
+English (AU), English (CA), English (IN), English (UK), English (US), French (CA), French (FR), German (DE), Italian (IT), Japanese (JP), Spanish (ES), Spanish (MX).
+Unfortunately, Hebrew is still impossible for her to speak.
+The general idea for speaking with alexa, is a summary of the link given below, and we will briefly summarize here:
+* Design a voice user interface for the language you want to support.
+* Include logic in your code to check incoming requests (IntentRequest, LaunchRequest, and SessionEndedRequest) for the user's language and respond in the correct language.
+* Deploy your updated code to the relevant endpoints (North America, Europe and India, and Far East)
+* Configure the skill in the developer console with the new endpoints, the new voice user interface, and other language-specific information.
+* Test the new language version of your skill & Configure the distribution for your skill.
+
+
+
+##### User's languages:
+Users who interact with Alexa in a particular language can use skills that support that language. For example, a user might set their Alexa device to use German.
+
 
 Relevant Links:
 
