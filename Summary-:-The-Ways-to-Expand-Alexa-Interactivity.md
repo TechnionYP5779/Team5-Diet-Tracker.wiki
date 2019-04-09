@@ -11,3 +11,9 @@ Relevant Links:
 ### Part 2: Find whether it possible to speak to alexa in different ways
 
 #### Languages:
+
+##### Alexa's Languages:
+
+Relevant Links:
+
+[1] - https://developer.amazon.com/docs/custom-skills/develop-skills-in-multiple-languages.html
