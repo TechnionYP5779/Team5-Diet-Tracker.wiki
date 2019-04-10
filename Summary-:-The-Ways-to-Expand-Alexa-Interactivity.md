@@ -32,6 +32,16 @@ These improvements let you take advantage of the code simplifications offered by
 
 #### Dialog model:
 
+The dialog model, can help to improve the accuracy and the comfort of the session with the Alexa. There are four components to the dialog model:
+
+1) **Required slots and prompts:** A required slot represents information that your skill must have in order to fulfill the user's request. For instance, the PlanMyTrip intent requires, at a minimum, the starting city (fromCity), destination city (toCity), and date (travelDate) to save trip details to a list. You can control the order in which Alexa asks for the slot values.
+
+2) **Slot confirmation prompts:** You can optionally designate a required slot as requiring confirmation. This means that the user must also confirm the slot value with a yes/no response before proceeding. Use confirmation sparingly, as users may find it annoying to be asked for confirmation frequently.
+
+3) **Intent confirmation prompts:** You can specify that the entire intent requires confirmation. This is common for skills that order products or make reservations. A confirmation prompt typically repeats back to the user all the information previously provided for the user to confirm. Again, use confirmations sparingly to avoid annoying users.
+
+4) **Slot validation rules and prompts:** You can configure a set of validation rules that the slot value provided by the user must pass to be considered valid. If the value fails validation, Alexa can use your prompts to ask for a corrected value. You can use slot validation rules with both required and non-required slots.
+
 
 #### Yes/No Intents in Dialog Model:
 
