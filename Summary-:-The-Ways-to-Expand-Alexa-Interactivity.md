@@ -1,6 +1,6 @@
 ### Part 1: check whether Alexa can ask the user yes/no question, or ask the user 2 questions in one intent
 
-##### AMAZON.YesIntent and Amazon.NoIntent:
+#### AMAZON.YesIntent and Amazon.NoIntent:
 
 We’re always looking for ways to increase skill dialog accuracy for Alexa. In that pursuit, in March 2018, Amazon announced an update to Alexa Skills Kit (ASK) dialog management features. This update lets you use the built-in Yes/No intents side-by-side with dialog management (slot elicitation, slot confirmation, and intent confirmation), which was not previously supported.  This allows you to create more natural conversations with your users.
 The AMAZON.YesIntent and AMAZON.NoIntent are useful for handling a “yes” or “no” utterance while improving dialog accuracy and creating more natural voice-first experiences. 
@@ -30,10 +30,10 @@ Skill handles AMAZON.YesIntent appropriately…
 These improvements let you take advantage of the code simplifications offered by dialogs without giving up useful design features like the Yes/No intents.
 
 
-##### Dialog model:
+#### Dialog model:
 
 
-##### Yes/No Intents in Dialog Model:
+#### Yes/No Intents in Dialog Model:
 
 if we want that the Alexa will be able to ask several yes/no questions, there is a one mainly way to do so. 
 One of the ways would be to keep the state or a question in the self.attributes. That is some kind of session variables which is shared between intents and wiped out once the user ends using a skill.
