@@ -50,6 +50,8 @@ One of the ways would be to keep the state or a question in the self.attributes.
 
 For example, you can store there the last question you have asked the user by self.attrbiutes["lastQuestionID"] = questionId or a current "level". Then, once your "Yes/No" intent has been triggered you can use that value and decide what to do next.
 
+To sum up, we can ask yes\no questions with the Alexa but we will need to save the question in our program if we want to ask several questions. Also, we can expand our interactivity with the dialog component that improve the session accuracy, and we should check in which of our intents we need to add this option.
+
 More info in the links below.
 
 Relevant Links:
