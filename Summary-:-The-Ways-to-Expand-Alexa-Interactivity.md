@@ -9,21 +9,21 @@ As an example, here’s a use case where we are considering a skill for planning
 
 This skill could also include AMAZON.YesIntent and AMAZON.NoIntent to get yes/no responses completely outside of the dialog:
 
-    **User:** Ask Plan My Trip to start a new trip leaving from Seattle. (This invokes the PlanMyTrip intent and fills the 
-    fromCity slot with the value “Seattle”.)
+**User:** Ask Plan My Trip to start a new trip leaving from Seattle. (This invokes the PlanMyTrip intent and fills the 
+fromCity slot with the value “Seattle”.)
 
-    **Alexa:** You said you are leaving from Seattle, right? (Confirmation prompt for the fromCity slot.)
+**Alexa:** You said you are leaving from Seattle, right? (Confirmation prompt for the fromCity slot.)
 
-    **User:** Yes. (Because the user is in a dialog currently requesting slot confirmation, this “yes” response is used to 
-    confirm the fromCity slot value.)
+**User:** Yes. (Because the user is in a dialog currently requesting slot confirmation, this “yes” response is used to 
+confirm the fromCity slot value.)
 
-    …(additional steps within the dialog to collect and confirm the remaining slots for the PlanMyTrip intent. Once the 
-    dialog is complete, the skill fulfills the user’s request by sending the final response for PlanMyTrip.)
+…(additional steps within the dialog to collect and confirm the remaining slots for the PlanMyTrip intent. Once the 
+dialog is complete, the skill fulfills the user’s request by sending the final response for PlanMyTrip.)
 
-    **Alexa:** I’ve saved your trip. Do you want to create another trip? (Since the previous dialog was complete, the 
-    user’s response to this question is outside the dialog and not related to the PlanMyTrip intent.)
+**Alexa:** I’ve saved your trip. Do you want to create another trip? (Since the previous dialog was complete, the 
+user’s response to this question is outside the dialog and not related to the PlanMyTrip intent.)
 
-    **User:** Yes. (Since the user is not within a dialog at this point, this response invokes AMAZON.YesIntent.)
+**User:** Yes. (Since the user is not within a dialog at this point, this response invokes AMAZON.YesIntent.)
 
 Skill handles AMAZON.YesIntent appropriately…
 
