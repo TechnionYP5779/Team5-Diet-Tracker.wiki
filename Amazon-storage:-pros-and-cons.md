@@ -1,6 +1,7 @@
 Currently we are using firebase as our database for the Diet Tracker skill.
 We read about amazon storage to see which one we should better use.
 Here are the pros and cons of changing the database from firebase to amazon storage:
+
 **Pros**
 * Probably faster because of the use of sql instead of nosql
 
