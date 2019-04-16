@@ -10,3 +10,5 @@ Here are the pros and cons of changing the database from firebase to amazon stor
 * Firebase is better suited for small apps
 * Firebase is easier to use
 * The speed differences are small
+
+For now we decided to stay with firebase because it works good for us and serves us well.
