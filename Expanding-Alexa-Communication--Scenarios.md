@@ -10,11 +10,16 @@ Until now, when we wanted to tell Alexa that we drank water or juice, we needed 
 
 
 #### 3. SetGoalIntent
+By far, the intent is required for the Alexa to follow the user's progress in carbs/fats/protein/calories. Therefore, the user asked "set my {Measure} goal to {Number} grams", and then his requested measure was recorded. But, what if the user forgets to mention which measure? or the number of grams required?
+Therefore, using the dialog feature, we forced both of the slots to be mandatory, so if he forgets one of them (or even two), he will be immediately asked about it, to complete the picture.
 
 #### 4. HowMuchIDrankIntent
 The user is forced to mention the drink he wishes to know how many cups of did he drink. The improvement we added, is to ask the user which drink did he refer to if he didn't clearly say it, and accordingly tell him the requested answer.
 
 #### 5. GetGoalIntent
+The intent is required for the Alexa to return the user's progress in carbs/fats/protein/calories. Therefore, the user asked "what is my {Measure} goal", and then his requested measure was returned. But, what if the user forgets to mention which measure?
+Therefore, using the dialog feature, we forced the {Measure} slot to be mandatory, so if he forgets it (fats/carbs/proteins/calories), he will be immediately asked about it, to fully satisfy him.
+
 
 #### 6. SetCigarLimiIntent
 
