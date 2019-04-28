@@ -28,9 +28,9 @@ Therefore, using the dialog feature, we forced the {Measure} slot to be mandator
 #### 6. SetCigarLimitIntent
 By now, in order to set the user's cigar limit, he asked Alexa "set my cigarette limit to {Number}". But, what if the user will wish Alexa to set the limit, but during a smalltalk conversation with it? Therefore, we enabled him to say "set my cigarette limit", and since the {Number} slot is now required to fulfill the intent, he will be asked to complete say the exact limit right afterwards.
 
-![](https://imgur.com/Wy0KrT3)
+![](https://i.imgur.com/Wy0KrT3.png)
 
 #### 7. AddWeightGoalIntent
 By far, the intent is required for the Alexa to follow the user's progress in weight. Therefore, the user asked "my weight goal is {Number}", and then his requested goal was recorded. But, what if the user forgets to mention his weight, or if he wants to mention it during a smalltalk with the Alexa? Therefore, using the dialog feature, we forced the {Number} slot to be mandatory, so he will be immediately asked about it, to furfill the intent.
 
-![](https://imgur.com/uJLKRJ2)
+![](https://i.imgur.com/uJLKRJ2.png)
