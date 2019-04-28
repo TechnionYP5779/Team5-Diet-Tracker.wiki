@@ -5,7 +5,7 @@ In this wiki, we will present several scenarios that would demonstrate our impro
 #### 2. AddDrinkIntent
 Until now, when we wanted to tell Alexa that we drank water or juice, we needed to tell immediately what we drank and how many we drank in the same message. But, sometimes, the user does not tell the whole information that Alexa needs in the same message. Now, with the use of the dialog option of Alexa skill we can give our information in parts and the Alexa would ask for the parts of information she did not get:
 
-![](https://imgur.com/PNzg5ye)
+![](https://i.imgur.com/PNzg5ye.png)
 
 
 #### 3. SetGoalIntent
