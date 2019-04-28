@@ -20,7 +20,7 @@ The user is forced to mention the drink he wishes to know how many cups of did h
 The intent is required for the Alexa to return the user's progress in carbs/fats/protein/calories. Therefore, the user asked "what is my {Measure} goal", and then his requested measure was returned. But, what if the user forgets to mention which measure?
 Therefore, using the dialog feature, we forced the {Measure} slot to be mandatory, so if he forgets it (fats/carbs/proteins/calories), he will be immediately asked about it, to fully satisfy him.
 
-
-#### 6. SetCigarLimiIntent
+#### 6. SetCigarLimitIntent
+By now, in order to set the user's cigar limit, he asked Alexa "set my cigarette limit to {Number}". But, what if the user will wish Alexa to set the limit, but during a smalltalk conversation with it? Therefore, we enabled him to say "set my cigarette limit", and since the {Number} slot is now required to fulfill the intent, he will be asked to complete say the exact limit right afterwards.
 
 #### 7. AddWeightGoalIntent
